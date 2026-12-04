@@ -5,7 +5,7 @@
   "price": 11.32,
   "change": -0.15,
   "changePercent": -1.31,
-  "volume": 62885377,
+  "volume": 66205501,
   "dayHigh": 11.42,
   "dayLow": 11.1,
   "fiftyTwoWeekHigh": 17.78,
@@ -14,5 +14,5 @@
   "previousOpen": 12.31,
   "previousClose": 11.47,
   "asOf": "12/03/2026 4:01 PM EST",
-  "fetchedAt": "2026-12-03T21:17:14Z"
+  "fetchedAt": "2026-12-04T10:53:18Z"
 }

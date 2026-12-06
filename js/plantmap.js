@@ -33,7 +33,7 @@ const PLANTS = [
   { id: "valencia",           name: "Valencia Body & Assembly",    city: "Almussafes, Valencia, Spain", country: "Spain", region: "europe", lat: 39.2830, lng: -0.4056, vehicles: ["Ford Kuga"] },
 
   /* ── Germany ── */
-  { id: "cologne",            name: "Cologne Assembly",            city: "Cologne, Germany",  country: "Germany", region: "europe", lat: 50.9859, lng: 6.9267,  vehicles: ["Ford Explorer EV", "Ford Capri EV"] },
+  { id: "cologne",            name: "Cologne Niehl Assembly",      city: "Cologne, Germany",  country: "Germany", region: "europe", lat: 50.9859, lng: 6.9267,  vehicles: ["Ford Explorer EV", "Ford Capri EV", "(Vehicle production ends June 2028)"] },
 
   /* ── Romania ── */
   { id: "craiova",            name: "Craiova Assembly",            city: "Craiova, Romania",  country: "Romania", region: "europe", lat: 44.3302, lng: 23.7948, vehicles: ["Ford Puma", "Ford Puma Gen-E", "Ford Transit Courier", "Ford Tourneo Courier"] },

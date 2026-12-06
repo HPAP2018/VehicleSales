@@ -12,7 +12,7 @@ const PLANTS = [
   { id: "flat-rock",          name: "Flat Rock Assembly Plant",    city: "Flat Rock, MI", country: "USA",       region: "americas", lat: 42.0968, lng: -83.2744, vehicles: ["Ford Mustang"] },
   { id: "kansas-city",        name: "Kansas City Assembly",        city: "Claycomo, MO", country: "USA",        region: "americas", lat: 39.2253, lng: -94.5178, vehicles: ["Ford F-150", "Ford Transit", "Ford E-Transit"] },
   { id: "kentucky-truck",     name: "Kentucky Truck Plant",        city: "Louisville, KY", country: "USA",      region: "americas", lat: 38.1766, lng: -85.7432, vehicles: ["Ford Super Duty", "Ford Expedition", "Lincoln Navigator"] },
-  { id: "louisville-assembly",name: "Louisville Assembly Plant",   city: "Louisville, KY", country: "USA",      region: "americas", lat: 38.1450, lng: -85.7680, vehicles: ["(Idle — retooling)"] },
+  { id: "louisville-assembly",name: "Louisville Assembly Plant",   city: "Louisville, KY", country: "USA",      region: "americas", lat: 38.1450, lng: -85.7680, vehicles: ["Ford Fathom"] },
   { id: "michigan-assembly",  name: "Michigan Assembly Plant",     city: "Wayne, MI", country: "USA",           region: "americas", lat: 42.2791, lng: -83.3878, vehicles: ["Ford Ranger", "Ford Bronco"] },
   { id: "ohio-assembly",      name: "Ohio Assembly Plant",         city: "Avon Lake, OH", country: "USA",       region: "americas", lat: 41.504,  lng: -82.035,  vehicles: ["Ford E-Series", "Ford F-650/750", "Ford F-350/450/550 Chassis Cab"] },
   { id: "detroit-chassis",    name: "Detroit Chassis Plant",       city: "Detroit, MI", country: "USA",         region: "americas", lat: 42.4106, lng: -83.0430, vehicles: ["Ford Stripped Chassis"] },

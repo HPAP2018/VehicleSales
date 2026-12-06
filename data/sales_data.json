@@ -1537,9 +1537,9 @@
         "Aug": 12332,
         "Sep": 15762,
         "Oct": 17969,
-        "Nov": null,
+        "Nov": 16456,
         "Dec": null,
-        "Full Year": 153723
+        "Full Year": 170179
       },
       "Maverick": {
         "Jan": 16202,
@@ -1552,9 +1552,9 @@
         "Aug": 12266,
         "Sep": 10985,
         "Oct": 19274,
-        "Nov": null,
+        "Nov": 17106,
         "Dec": null,
-        "Full Year": 152766
+        "Full Year": 169872
       },
       "Ford Mustang": {
         "Jan": 4383,
@@ -1567,9 +1567,9 @@
         "Aug": 5391,
         "Sep": 5823,
         "Oct": 5553,
-        "Nov": null,
+        "Nov": 3700,
         "Dec": null,
-        "Full Year": 50322
+        "Full Year": 54022
       },
       "Mustang GTD": {
         "Jan": 42,
@@ -1582,9 +1582,9 @@
         "Aug": 50,
         "Sep": 54,
         "Oct": 68,
-        "Nov": null,
+        "Nov": 49,
         "Dec": null,
-        "Full Year": 506
+        "Full Year": 555
       },
       "Ranger": {
         "Jan": 3716,
@@ -1597,9 +1597,9 @@
         "Aug": 8597,
         "Sep": 8559,
         "Oct": 9003,
-        "Nov": null,
+        "Nov": 7883,
         "Dec": null,
-        "Full Year": 67553
+        "Full Year": 75436
       },
       "Bronco": {
         "Jan": 10550,
@@ -1612,9 +1612,9 @@
         "Aug": 15025,
         "Sep": 14735,
         "Oct": 15843,
-        "Nov": null,
+        "Nov": 13260,
         "Dec": null,
-        "Full Year": 142909
+        "Full Year": 156169
       },
       "Mustang Mach-E": {
         "Jan": 3826,
@@ -1627,9 +1627,9 @@
         "Aug": 3172,
         "Sep": 1761,
         "Oct": 3037,
-        "Nov": null,
+        "Nov": 3205,
         "Dec": null,
-        "Full Year": 29772
+        "Full Year": 32977
       },
       "Ford F-Series (F-150)": {
         "Jan": 42841,
@@ -1642,9 +1642,9 @@
         "Aug": 57504,
         "Sep": 42846,
         "Oct": 62082,
-        "Nov": null,
+        "Nov": 52480,
         "Dec": null,
-        "Full Year": 509758
+        "Full Year": 562238
       },
       "Ford F-Series (Super Duty)": {
         "Jan": 15329,
@@ -1657,9 +1657,9 @@
         "Aug": 39263,
         "Sep": 35140,
         "Oct": 40399,
-        "Nov": null,
+        "Nov": 36233,
         "Dec": null,
-        "Full Year": 326409
+        "Full Year": 362642
       },
       "Ford Expedition": {
         "Jan": 7061,
@@ -1672,9 +1672,9 @@
         "Aug": 7547,
         "Sep": 8597,
         "Oct": 7718,
-        "Nov": null,
+        "Nov": 6494,
         "Dec": null,
-        "Full Year": 80847
+        "Full Year": 87341
       },
       "Lincoln Navigator": {
         "Jan": 2195,
@@ -1687,9 +1687,9 @@
         "Aug": 1578,
         "Sep": 1896,
         "Oct": 2221,
-        "Nov": null,
+        "Nov": 2025,
         "Dec": null,
-        "Full Year": 22106
+        "Full Year": 24131
       },
       "Ford Explorer": {
         "Jan": 22532,
@@ -1702,9 +1702,9 @@
         "Aug": 24969,
         "Sep": 25656,
         "Oct": 26765,
-        "Nov": null,
+        "Nov": 23607,
         "Dec": null,
-        "Full Year": 245722
+        "Full Year": 269329
       },
       "Lincoln Aviator": {
         "Jan": 2116,
@@ -1717,9 +1717,9 @@
         "Aug": 3068,
         "Sep": 3153,
         "Oct": 3371,
-        "Nov": null,
+        "Nov": 3124,
         "Dec": null,
-        "Full Year": 25503
+        "Full Year": 28627
       },
       "Ford Transit": {
         "Jan": 10800,
@@ -1732,9 +1732,9 @@
         "Aug": 17474,
         "Sep": 16672,
         "Oct": 12049,
-        "Nov": null,
+        "Nov": 15070,
         "Dec": null,
-        "Full Year": 145593
+        "Full Year": 160663
       },
       "Ford Econoline": {
         "Jan": 3198,
@@ -1747,9 +1747,9 @@
         "Aug": 3289,
         "Sep": 2768,
         "Oct": 4321,
-        "Nov": null,
+        "Nov": 3057,
         "Dec": null,
-        "Full Year": 35346
+        "Full Year": 38403
       },
       "Medium Truck": {
         "Jan": 864,
@@ -1762,9 +1762,9 @@
         "Aug": 938,
         "Sep": 1259,
         "Oct": 1532,
-        "Nov": null,
+        "Nov": 1193,
         "Dec": null,
-        "Full Year": 10227
+        "Full Year": 11420
       },
       "Stripped Chassis": {
         "Jan": 648,
@@ -1777,20 +1777,35 @@
         "Aug": 1281,
         "Sep": 1186,
         "Oct": 1348,
-        "Nov": null,
+        "Nov": 1173,
         "Dec": null,
-        "Full Year": 11240
+        "Full Year": 12413
+      },
+      "Fathom": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": 5,
+        "Dec": null,
+        "Full Year": 5
       }
     }
   },
   "_meta": {
     "notes": {
-      "2026": "Data covers Jan-Oct 2026; Full Year column shows YTD total.",
+      "2026": "Data covers Jan-Nov 2026; Full Year column shows YTD total.",
       "source": "Ford Motor Company official monthly production reports.",
       "sales": "U.S. sales by nameplate, Jan 2023 onward. Quarter-closing months (Mar/Jun/Sep/Dec) are not published standalone by Ford and are derived from the quarterly release's year-to-date column.",
-      "sales_2026": "Sales data covers Jan-Oct 2026; Full Year column shows YTD total."
+      "sales_2026": "Sales data covers Jan-Nov 2026; Full Year column shows YTD total."
     },
-    "lastUpdated": "2026-11-08"
+    "lastUpdated": "2026-12-06"
   },
   "sales": {
     "2023": {
@@ -2726,9 +2741,9 @@
         "Aug": 1732,
         "Sep": 1725,
         "Oct": 2789,
-        "Nov": null,
+        "Nov": 2632,
         "Dec": null,
-        "Full Year": 21098
+        "Full Year": 23730
       },
       "Bronco": {
         "Jan": 10814,
@@ -2741,9 +2756,9 @@
         "Aug": 12204,
         "Sep": 12741,
         "Oct": 10712,
-        "Nov": null,
+        "Nov": 10320,
         "Dec": null,
-        "Full Year": 125668
+        "Full Year": 135988
       },
       "Bronco Sport": {
         "Jan": 10641,
@@ -2756,9 +2771,9 @@
         "Aug": 11827,
         "Sep": 10829,
         "Oct": 10356,
-        "Nov": null,
+        "Nov": 10032,
         "Dec": null,
-        "Full Year": 116594
+        "Full Year": 126626
       },
       "Corsair": {
         "Jan": 1619,
@@ -2771,7 +2786,7 @@
         "Aug": 266,
         "Sep": 0,
         "Oct": 0,
-        "Nov": null,
+        "Nov": 0,
         "Dec": null,
         "Full Year": 8414
       },
@@ -2786,9 +2801,9 @@
         "Aug": 3095,
         "Sep": 3137,
         "Oct": 2721,
-        "Nov": null,
+        "Nov": 2516,
         "Dec": null,
-        "Full Year": 30195
+        "Full Year": 32711
       },
       "Edge": {
         "Jan": 0,
@@ -2801,7 +2816,7 @@
         "Aug": 0,
         "Sep": 0,
         "Oct": 0,
-        "Nov": null,
+        "Nov": 0,
         "Dec": null,
         "Full Year": 0
       },
@@ -2816,9 +2831,9 @@
         "Aug": 1446,
         "Sep": 644,
         "Oct": 150,
-        "Nov": null,
+        "Nov": 75,
         "Dec": null,
-        "Full Year": 28976
+        "Full Year": 29051
       },
       "Expedition": {
         "Jan": 5269,
@@ -2831,9 +2846,9 @@
         "Aug": 7765,
         "Sep": 6298,
         "Oct": 8546,
-        "Nov": null,
+        "Nov": 5892,
         "Dec": null,
-        "Full Year": 68817
+        "Full Year": 74709
       },
       "Explorer": {
         "Jan": 17655,
@@ -2846,9 +2861,9 @@
         "Aug": 19801,
         "Sep": 23580,
         "Oct": 23885,
-        "Nov": null,
+        "Nov": 18860,
         "Dec": null,
-        "Full Year": 213095
+        "Full Year": 231955
       },
       "F-Series": {
         "Jan": 47981,
@@ -2861,9 +2876,9 @@
         "Aug": 67504,
         "Sep": 67448,
         "Oct": 73482,
-        "Nov": null,
+        "Nov": 67437,
         "Dec": null,
-        "Full Year": 634990
+        "Full Year": 702427
       },
       "Heavy Trucks": {
         "Jan": 764,
@@ -2876,9 +2891,9 @@
         "Aug": 783,
         "Sep": 555,
         "Oct": 681,
-        "Nov": null,
+        "Nov": 541,
         "Dec": null,
-        "Full Year": 8603
+        "Full Year": 9144
       },
       "Maverick": {
         "Jan": 9885,
@@ -2891,9 +2906,9 @@
         "Aug": 13680,
         "Sep": 12768,
         "Oct": 11466,
-        "Nov": null,
+        "Nov": 10120,
         "Dec": null,
-        "Full Year": 135147
+        "Full Year": 145267
       },
       "Mustang": {
         "Jan": 3609,
@@ -2906,9 +2921,9 @@
         "Aug": 3647,
         "Sep": 2907,
         "Oct": 3092,
-        "Nov": null,
+        "Nov": 2607,
         "Dec": null,
-        "Full Year": 41777
+        "Full Year": 44384
       },
       "Mustang Mach-E": {
         "Jan": 1040,
@@ -2921,9 +2936,9 @@
         "Aug": 1989,
         "Sep": 1722,
         "Oct": 1239,
-        "Nov": null,
+        "Nov": 1053,
         "Dec": null,
-        "Full Year": 18445
+        "Full Year": 19498
       },
       "Nautilus": {
         "Jan": 1988,
@@ -2936,9 +2951,9 @@
         "Aug": 3627,
         "Sep": 3571,
         "Oct": 3083,
-        "Nov": null,
+        "Nov": 2432,
         "Dec": null,
-        "Full Year": 30331
+        "Full Year": 32763
       },
       "Navigator": {
         "Jan": 1572,
@@ -2951,9 +2966,9 @@
         "Aug": 1881,
         "Sep": 1586,
         "Oct": 2096,
-        "Nov": null,
+        "Nov": 2177,
         "Dec": null,
-        "Full Year": 17612
+        "Full Year": 19789
       },
       "Ranger": {
         "Jan": 5671,
@@ -2966,9 +2981,9 @@
         "Aug": 6033,
         "Sep": 5705,
         "Oct": 5656,
-        "Nov": null,
+        "Nov": 5141,
         "Dec": null,
-        "Full Year": 57286
+        "Full Year": 62427
       },
       "Transit": {
         "Jan": 8159,
@@ -2981,9 +2996,9 @@
         "Aug": 13401,
         "Sep": 13916,
         "Oct": 14169,
-        "Nov": null,
+        "Nov": 8420,
         "Dec": null,
-        "Full Year": 133354
+        "Full Year": 141774
       }
     }
   }

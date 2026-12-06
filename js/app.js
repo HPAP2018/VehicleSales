@@ -121,7 +121,9 @@ function vehicleKeys(ds, y) {
 /* ── Boot ───────────────────────────────────────────────────────────────── */
 async function init() {
   try {
-    const res = await fetch("data/sales_data.json");
+    // Revalidate rather than trust the browser cache, so a data refresh shows
+    // up without a hard reload. Unchanged files still come back as a cheap 304.
+    const res = await fetch("data/sales_data.json", { cache: "no-cache" });
     DATA = await res.json();
   } catch (e) {
     document.getElementById("app-root").innerHTML =
